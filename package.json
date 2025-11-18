@@ -1,0 +1,14 @@
+{
+  "name": "jquery-ui-game",
+  "version": "1.0.0",
+  "description": "Browser game with jQuery UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "path": "^0.12.7"
+  }
+}

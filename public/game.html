@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра - Знайди Пару</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/smoothness/jquery-ui.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h2>Знайди Пару</h2>
+            <div class="controls">
+                <select id="categorySelect" class="ui-widget ui-widget-content">
+                    <option value="animals">Тварини</option>
+                    <option value="insects">Комахи</option>
+                    <option value="fishes">Риби</option>
+                </select>
+                <button id="restartGame" class="ui-button ui-widget ui-corner-all">Почати з початку</button>
+            </div>
+        </div>
+
+        <div class="game-content">
+            <div class="current-image-section">
+                <h3>Поточна картинка:</h3>
+                <div id="currentImage" class="current-image"></div>
+            </div>
+
+            <div class="game-board-section">
+                <h3>Поле гри:</h3>
+                <div id="gameBoard" class="game-board"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="successDialog" title="Вітання!" style="display: none;">
+        <p>Вітаємо! Ви успішно знайшли всі пари!</p>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

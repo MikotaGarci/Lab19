@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра - Головна</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/smoothness/jquery-ui.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-page">
+            <h1 class="game-title">Знайди Пару</h1>
+            <button id="startGame" class="ui-button ui-widget ui-corner-all">Почати гру</button>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $('#startGame').click(function() {
+                window.location.href = '/game';
+            });
+        });
+    </script>
+</body>
+</html>
